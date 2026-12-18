@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Place an Order</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER AND NAVIGATION -->
+    <header class="site-header">
+        <h1>Hidden Manna Bakehouse</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="order.html">Place an Order</a>
+            <a href="terms.html">Terms & Conditions</a>
+        </nav>
+    </header>
+
+    <!-- Main Order Section -->
+    <main class="order-section">
+
+        <h2>Place Your Order</h2>
+
+        <p>We would love to make something special for you!</p>
+
+        <form class="order-form">
+
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name"
+                   placeholder="Enter your full name" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email"
+                   placeholder="Enter your email" required>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone"
+                   placeholder="Enter your phone number" required>
+
+            <label for="product">Select a Product</label>
+            <select id="product" name="product" required>
+                <option value="">Choose a product</option>
+                <option value="Cupcakes">Cupcakes</option>
+                <option value="Cake Parfait">Cake Parfait</option>
+                <option value="Brownies">Brownies</option>
+                <option value="Doughnuts">Doughnuts</option>
+                <option value="Meat Pie">Meat Pie</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <label for="quantity">Quantity</label>
+            <input type="number" id="quantity" name="quantity"
+                   min="1" placeholder="Enter quantity" required>
+
+            <label for="location">Delivery Location</label>
+<textarea id="location" name="location"
+          rows="3"
+          placeholder="Enter your delivery address"
+          required></textarea>
+
+          <label for="payment">Select Payment Method</label>
+
+<select id="payment" name="payment" required>
+    <option value="">Choose payment method</option>
+    <option value="MTN Mobile Money">MTN Mobile Money</option>
+    <option value="Telecel Cash">Telecel Cash</option>
+    <option value="AT Money">AT Money</option>
+    <option value="Card">Debit/Credit Card</option>
+    <option value="Cash on Delivery">Cash on Delivery</option>
+</select>
+
+            <button type="submit">Submit Order Request</button>
+
+        </form>
+
+    </main>
+
+    <footer>
+       <footer 
+        <p>&copy; 2026 Hidden Manna Bakehouse. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
